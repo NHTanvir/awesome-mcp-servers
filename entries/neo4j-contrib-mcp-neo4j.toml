@@ -1,0 +1,11 @@
+name = "Neo4j Cypher"
+repo = "https://github.com/neo4j-contrib/mcp-neo4j"
+path = "servers/mcp-neo4j-cypher"
+registry_type = "pypi"
+package = "mcp-neo4j-cypher"
+transport = "stdio"
+registry_name = "io.github.neo4j-contrib/mcp-neo4j-cypher"
+language = "python"
+category = "databases"
+official = true
+blurb = "Reads the schema of a Neo4j graph and runs Cypher queries."

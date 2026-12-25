@@ -1,0 +1,10 @@
+name = "MongoDB"
+repo = "https://github.com/mongodb-js/mongodb-mcp-server"
+registry_type = "npm"
+package = "mongodb-mcp-server"
+transport = "stdio"
+registry_name = "io.github.mongodb-js/mongodb-mcp-server"
+language = "typescript"
+category = "databases"
+official = true
+blurb = "Queries collections and manages Atlas clusters."

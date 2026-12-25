@@ -1,0 +1,11 @@
+name = "Time"
+repo = "https://github.com/modelcontextprotocol/servers"
+path = "src/time"
+registry_type = "pypi"
+package = "mcp-server-time"
+transport = "stdio"
+registry_name = "io.github.modelcontextprotocol/server-time"
+language = "python"
+category = "reference"
+official = true
+blurb = "Gives the current time and converts between time zones."
