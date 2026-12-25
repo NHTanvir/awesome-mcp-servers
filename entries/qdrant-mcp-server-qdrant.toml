@@ -1,0 +1,10 @@
+name = "Qdrant"
+repo = "https://github.com/qdrant/mcp-server-qdrant"
+registry_type = "pypi"
+package = "mcp-server-qdrant"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "databases"
+official = true
+blurb = "Stores and finds text by meaning in a Qdrant collection."
