@@ -1,0 +1,10 @@
+name = "Logfire"
+repo = "https://github.com/pydantic/logfire-mcp"
+registry_type = "pypi"
+package = "logfire-mcp"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "observability"
+official = true
+blurb = "Exceptions and trace queries from Pydantic Logfire."
