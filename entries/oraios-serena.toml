@@ -1,0 +1,10 @@
+name = "Serena"
+repo = "https://github.com/oraios/serena"
+registry_type = "pypi"
+package = "serena-agent"
+transport = "stdio"
+registry_name = "io.github.oraios/serena"
+language = "python"
+category = "code"
+official = false
+blurb = "Finds and edits code by symbol instead of by text, through language servers."

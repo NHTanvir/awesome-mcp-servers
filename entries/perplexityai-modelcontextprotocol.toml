@@ -1,0 +1,10 @@
+name = "Perplexity"
+repo = "https://github.com/perplexityai/modelcontextprotocol"
+registry_type = "npm"
+package = "@perplexity-ai/mcp-server"
+transport = "stdio"
+registry_name = "ai.perplexity/mcp-server"
+language = "typescript"
+category = "search"
+official = true
+blurb = "Web search, answers and longer research from Perplexity."
