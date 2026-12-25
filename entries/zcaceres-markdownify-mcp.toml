@@ -1,0 +1,10 @@
+name = "Markdownify"
+repo = "https://github.com/zcaceres/markdownify-mcp"
+registry_type = "npm"
+package = "mcp-markdownify-server"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "files"
+official = false
+blurb = "Converts files, web pages and YouTube videos to Markdown."

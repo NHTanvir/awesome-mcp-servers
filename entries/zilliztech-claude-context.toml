@@ -1,0 +1,11 @@
+name = "Claude Context"
+repo = "https://github.com/zilliztech/claude-context"
+path = "packages/mcp"
+registry_type = "npm"
+package = "@zilliz/claude-context-mcp"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "code"
+official = true
+blurb = "Semantic search over a codebase, stored in a Milvus vector database."
