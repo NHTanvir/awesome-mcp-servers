@@ -1,0 +1,10 @@
+name = "Google Analytics"
+repo = "https://github.com/googleanalytics/google-analytics-mcp"
+registry_type = "pypi"
+package = "analytics-mcp"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "other"
+official = true
+blurb = "Reports and account settings from Google Analytics."

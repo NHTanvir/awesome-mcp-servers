@@ -1,0 +1,10 @@
+name = "Figma Context"
+repo = "https://github.com/GLips/Figma-Context-MCP"
+registry_type = "npm"
+package = "figma-developer-mcp"
+transport = "stdio"
+registry_name = "io.github.GLips/Figma-Context-MCP"
+language = "typescript"
+category = "creative"
+official = false
+blurb = "Gives a coding agent the layout data of a Figma file."
