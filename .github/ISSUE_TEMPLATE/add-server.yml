@@ -1,0 +1,72 @@
+name: Add a server
+description: Suggest an MCP server (if you cannot open a PR)
+title: "Add: "
+labels: [add-server]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Folder in a monorepo (empty otherwise)
+  - type: dropdown
+    id: registry_type
+    attributes:
+      label: Package type
+      options: [npm, pypi, nuget, cargo, oci, mcpb, none]
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Package name (empty when there is no package)
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Transport
+      options: [stdio, streamable-http]
+    validations:
+      required: true
+  - type: input
+    id: registry_name
+    attributes:
+      label: Name in the official MCP registry (empty when it is not there)
+      placeholder: io.github.owner/server
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [typescript, javascript, python, go, rust, csharp, java, kotlin, ruby, php, swift, other]
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [reference, code, browsers, databases, cloud, observability, search, work, files, creative, other]
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Properties
+      options:
+        - label: The repository belongs to the vendor of the service (official).
+        - label: I maintain this server.
