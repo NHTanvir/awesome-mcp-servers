@@ -1,0 +1,10 @@
+name = "Microsoft 365"
+repo = "https://github.com/Softeria/ms-365-mcp-server"
+registry_type = "npm"
+package = "@softeria/ms-365-mcp-server"
+transport = "stdio"
+registry_name = "io.github.Softeria/ms-365-mcp-server"
+language = "typescript"
+category = "work"
+official = false
+blurb = "Outlook, Calendar, OneDrive, Excel, Teams and To Do through Microsoft Graph."

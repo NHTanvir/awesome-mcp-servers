@@ -1,0 +1,10 @@
+name = "Pinecone"
+repo = "https://github.com/pinecone-io/pinecone-mcp"
+registry_type = "npm"
+package = "@pinecone-database/mcp"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "databases"
+official = true
+blurb = "Indexes and records in Pinecone, and its documentation."

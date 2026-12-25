@@ -1,0 +1,10 @@
+name = "Postman"
+repo = "https://github.com/postmanlabs/postman-mcp-server"
+registry_type = "npm"
+package = "@postman/postman-mcp-server"
+transport = "stdio"
+registry_name = "com.postman/postman-mcp-server"
+language = "typescript"
+category = "code"
+official = true
+blurb = "Collections, environments, mocks and API specifications in Postman."

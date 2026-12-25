@@ -1,0 +1,10 @@
+name = "Snyk"
+repo = "https://github.com/snyk/studio-mcp"
+registry_type = "npm"
+package = "snyk"
+transport = "stdio"
+registry_name = "io.snyk/mcp"
+language = "go"
+category = "code"
+official = true
+blurb = "Scans code, dependencies, containers and infrastructure files for known problems."

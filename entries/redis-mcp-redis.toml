@@ -1,0 +1,10 @@
+name = "Redis"
+repo = "https://github.com/redis/mcp-redis"
+registry_type = "pypi"
+package = "redis-mcp-server"
+transport = "stdio"
+registry_name = "io.github.redis/mcp-redis"
+language = "python"
+category = "databases"
+official = true
+blurb = "Reads, writes and searches data in Redis."
