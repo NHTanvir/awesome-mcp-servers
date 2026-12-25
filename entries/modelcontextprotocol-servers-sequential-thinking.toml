@@ -1,0 +1,11 @@
+name = "Sequential Thinking"
+repo = "https://github.com/modelcontextprotocol/servers"
+path = "src/sequentialthinking"
+registry_type = "npm"
+package = "@modelcontextprotocol/server-sequential-thinking"
+transport = "stdio"
+registry_name = "io.github.modelcontextprotocol/server-sequential-thinking"
+language = "typescript"
+category = "reference"
+official = true
+blurb = "Lets a model work through a problem in steps that it can revise or branch."

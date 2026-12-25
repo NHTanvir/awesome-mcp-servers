@@ -1,0 +1,11 @@
+name = "Everything"
+repo = "https://github.com/modelcontextprotocol/servers"
+path = "src/everything"
+registry_type = "npm"
+package = "@modelcontextprotocol/server-everything"
+transport = "stdio"
+registry_name = "io.github.modelcontextprotocol/server-everything"
+language = "typescript"
+category = "reference"
+official = true
+blurb = "Uses every MCP feature, for people who test a client."

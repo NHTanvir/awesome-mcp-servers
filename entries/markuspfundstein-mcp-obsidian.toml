@@ -1,0 +1,10 @@
+name = "Obsidian"
+repo = "https://github.com/MarkusPfundstein/mcp-obsidian"
+registry_type = "pypi"
+package = "mcp-obsidian"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "files"
+official = false
+blurb = "Reads, searches and edits an Obsidian vault through its Local REST API plugin."

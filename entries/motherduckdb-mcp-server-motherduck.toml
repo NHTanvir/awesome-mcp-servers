@@ -1,0 +1,10 @@
+name = "MotherDuck and DuckDB"
+repo = "https://github.com/motherduckdb/mcp-server-motherduck"
+registry_type = "pypi"
+package = "mcp-server-motherduck"
+transport = "stdio"
+registry_name = "io.github.motherduckdb/mcp-server-motherduck"
+language = "python"
+category = "databases"
+official = true
+blurb = "SQL over local DuckDB files and MotherDuck."

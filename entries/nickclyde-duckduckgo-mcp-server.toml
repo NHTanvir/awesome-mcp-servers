@@ -1,0 +1,10 @@
+name = "DuckDuckGo"
+repo = "https://github.com/nickclyde/duckduckgo-mcp-server"
+registry_type = "pypi"
+package = "duckduckgo-mcp-server"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "search"
+official = false
+blurb = "Search results and page text from DuckDuckGo, without an API key."

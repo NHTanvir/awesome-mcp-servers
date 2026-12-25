@@ -1,0 +1,10 @@
+name = "Playwright"
+repo = "https://github.com/microsoft/playwright-mcp"
+registry_type = "npm"
+package = "@playwright/mcp"
+transport = "stdio"
+registry_name = "io.github.microsoft/playwright-mcp"
+language = "typescript"
+category = "browsers"
+official = true
+blurb = "Drives a browser through its accessibility tree, without screenshots."

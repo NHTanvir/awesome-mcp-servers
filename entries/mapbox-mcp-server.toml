@@ -1,0 +1,10 @@
+name = "Mapbox"
+repo = "https://github.com/mapbox/mcp-server"
+registry_type = "npm"
+package = "@mapbox/mcp-server"
+transport = "stdio"
+registry_name = "io.github.mapbox/mcp-server"
+language = "typescript"
+category = "other"
+official = true
+blurb = "Geocoding, place search, directions and travel-time areas from Mapbox."

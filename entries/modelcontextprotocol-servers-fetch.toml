@@ -1,0 +1,11 @@
+name = "Fetch"
+repo = "https://github.com/modelcontextprotocol/servers"
+path = "src/fetch"
+registry_type = "pypi"
+package = "mcp-server-fetch"
+transport = "stdio"
+registry_name = "io.github.modelcontextprotocol/server-fetch"
+language = "python"
+category = "reference"
+official = true
+blurb = "Downloads a web page and converts it to Markdown."

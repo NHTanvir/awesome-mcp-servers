@@ -1,0 +1,11 @@
+name = "Docs Search"
+repo = "https://github.com/NHTanvir/docs-search-mcp"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "files"
+official = false
+blurb = "Searches a folder of Markdown files, reads single sections and finds broken links, offline."
+maintainer = true

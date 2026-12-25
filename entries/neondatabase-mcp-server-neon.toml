@@ -1,0 +1,10 @@
+name = "Neon"
+repo = "https://github.com/neondatabase/mcp-server-neon"
+registry_type = "npm"
+package = "@neondatabase/mcp-server-neon"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "databases"
+official = true
+blurb = "Projects, branches and SQL in Neon's serverless PostgreSQL."

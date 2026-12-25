@@ -1,0 +1,11 @@
+name = "Memory"
+repo = "https://github.com/modelcontextprotocol/servers"
+path = "src/memory"
+registry_type = "npm"
+package = "@modelcontextprotocol/server-memory"
+transport = "stdio"
+registry_name = "io.github.modelcontextprotocol/server-memory"
+language = "typescript"
+category = "reference"
+official = true
+blurb = "Keeps facts between chats as a graph of entities and relations."
