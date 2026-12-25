@@ -1,0 +1,11 @@
+name = "SQLite Reader"
+repo = "https://github.com/NHTanvir/sqlite-reader-mcp"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "databases"
+official = false
+blurb = "Explores a SQLite file and runs SELECT queries; every write is refused."
+maintainer = true

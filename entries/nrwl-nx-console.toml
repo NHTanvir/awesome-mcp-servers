@@ -1,0 +1,11 @@
+name = "Nx"
+repo = "https://github.com/nrwl/nx-console"
+path = "apps/nx-mcp"
+registry_type = "npm"
+package = "nx-mcp"
+transport = "stdio"
+registry_name = "io.github.nrwl/nx-mcp"
+language = "typescript"
+category = "code"
+official = true
+blurb = "Projects, tasks, generators and docs of an Nx workspace."
