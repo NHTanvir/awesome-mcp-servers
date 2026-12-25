@@ -1,0 +1,10 @@
+name = "Tavily"
+repo = "https://github.com/tavily-ai/tavily-mcp"
+registry_type = "npm"
+package = "tavily-mcp"
+transport = "stdio"
+registry_name = "io.github.tavily-ai/tavily-mcp"
+language = "typescript"
+category = "search"
+official = true
+blurb = "Search, extract, crawl and site maps from Tavily."

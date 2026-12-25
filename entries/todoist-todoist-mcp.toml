@@ -1,0 +1,10 @@
+name = "Todoist"
+repo = "https://github.com/todoist/todoist-mcp"
+registry_type = "npm"
+package = "@doist/todoist-mcp"
+transport = "stdio"
+registry_name = "net.todoist/mcp"
+language = "typescript"
+category = "work"
+official = true
+blurb = "Tasks, projects and sections in Todoist."
