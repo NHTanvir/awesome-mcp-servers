@@ -1,0 +1,10 @@
+name = "ClickHouse"
+repo = "https://github.com/ClickHouse/mcp-clickhouse"
+registry_type = "pypi"
+package = "mcp-clickhouse"
+transport = "stdio"
+registry_name = "io.github.ClickHouse/mcp-clickhouse"
+language = "python"
+category = "databases"
+official = true
+blurb = "Lists tables and runs queries in ClickHouse and chDB."

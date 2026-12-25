@@ -1,0 +1,10 @@
+name = "CircleCI"
+repo = "https://github.com/CircleCI-Public/mcp-server-circleci"
+registry_type = "npm"
+package = "@circleci/mcp-server-circleci"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "code"
+official = true
+blurb = "Build failures, flaky tests and pipeline status from CircleCI."

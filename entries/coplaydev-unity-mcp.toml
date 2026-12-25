@@ -1,0 +1,10 @@
+name = "Unity"
+repo = "https://github.com/CoplayDev/unity-mcp"
+registry_type = "pypi"
+package = "mcpforunityserver"
+transport = "stdio"
+registry_name = ""
+language = "csharp"
+category = "creative"
+official = false
+blurb = "Edits scenes, assets and scripts in the Unity Editor."
