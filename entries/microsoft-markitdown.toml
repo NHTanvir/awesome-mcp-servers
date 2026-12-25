@@ -1,0 +1,11 @@
+name = "MarkItDown"
+repo = "https://github.com/microsoft/markitdown"
+path = "packages/markitdown-mcp"
+registry_type = "pypi"
+package = "markitdown-mcp"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "files"
+official = true
+blurb = "Converts PDF, Office, image and audio files to Markdown."

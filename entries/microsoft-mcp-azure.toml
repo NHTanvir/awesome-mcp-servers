@@ -1,0 +1,11 @@
+name = "Azure"
+repo = "https://github.com/microsoft/mcp"
+path = "servers/Azure.Mcp.Server"
+registry_type = "npm"
+package = "@azure/mcp"
+transport = "stdio"
+registry_name = "com.microsoft/azure"
+language = "csharp"
+category = "cloud"
+official = true
+blurb = "Storage, databases, monitoring and other Azure services."
