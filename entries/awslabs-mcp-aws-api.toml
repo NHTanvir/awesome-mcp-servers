@@ -1,0 +1,11 @@
+name = "AWS API"
+repo = "https://github.com/awslabs/mcp"
+path = "src/aws-api-mcp-server"
+registry_type = "pypi"
+package = "awslabs.aws-api-mcp-server"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "cloud"
+official = true
+blurb = "Suggests and runs AWS CLI commands with your credentials."

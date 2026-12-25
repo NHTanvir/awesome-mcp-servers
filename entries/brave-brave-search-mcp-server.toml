@@ -1,0 +1,10 @@
+name = "Brave Search"
+repo = "https://github.com/brave/brave-search-mcp-server"
+registry_type = "npm"
+package = "@brave/brave-search-mcp-server"
+transport = "stdio"
+registry_name = "io.github.brave/brave-search-mcp-server"
+language = "typescript"
+category = "search"
+official = true
+blurb = "Web, image, video and news results from Brave's own index."

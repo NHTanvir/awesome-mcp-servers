@@ -1,0 +1,11 @@
+name = "AWS Documentation"
+repo = "https://github.com/awslabs/mcp"
+path = "src/aws-documentation-mcp-server"
+registry_type = "pypi"
+package = "awslabs.aws-documentation-mcp-server"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "cloud"
+official = true
+blurb = "Searches and reads the AWS documentation."

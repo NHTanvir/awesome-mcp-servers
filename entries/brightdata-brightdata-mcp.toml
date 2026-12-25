@@ -1,0 +1,10 @@
+name = "Bright Data"
+repo = "https://github.com/brightdata/brightdata-mcp"
+registry_type = "npm"
+package = "@brightdata/mcp"
+transport = "stdio"
+registry_name = "io.github.brightdata/brightdata-mcp"
+language = "javascript"
+category = "search"
+official = true
+blurb = "Search, page content and browser sessions through Bright Data's network."
