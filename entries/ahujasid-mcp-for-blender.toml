@@ -1,0 +1,10 @@
+name = "Blender"
+repo = "https://github.com/ahujasid/mcp-for-blender"
+registry_type = "pypi"
+package = "mcp-for-blender"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "creative"
+official = false
+blurb = "Builds and changes scenes in Blender from chat."

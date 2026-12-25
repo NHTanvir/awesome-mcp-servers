@@ -1,0 +1,55 @@
+# Category ids in README order. Every entry uses one of these ids.
+[[category]]
+id = "reference"
+title = "Reference Servers"
+intro = "Small servers that the Model Context Protocol project maintains as examples and basics."
+
+[[category]]
+id = "code"
+title = "Code, CI and Docs"
+intro = "Repositories, code search, builds, API clients and library documentation."
+
+[[category]]
+id = "browsers"
+title = "Browsers and Phones"
+intro = "Control a real browser, or an iOS or Android device."
+
+[[category]]
+id = "databases"
+title = "Databases"
+intro = "Read schemas and run queries. Give the server a read-only account when you can."
+
+[[category]]
+id = "cloud"
+title = "Cloud and Infrastructure"
+intro = "Cloud accounts, clusters and infrastructure code."
+
+[[category]]
+id = "observability"
+title = "Monitoring and Tracing"
+intro = "Errors, logs, metrics and traces, for apps and for agents."
+
+[[category]]
+id = "search"
+title = "Web Search and Scraping"
+intro = "Search the web and turn pages into text."
+
+[[category]]
+id = "work"
+title = "Work and Messaging"
+intro = "Issues, documents, mail, calendars, chat and tasks."
+
+[[category]]
+id = "files"
+title = "Files, Notes and Research"
+intro = "Local files, notes, papers and transcripts."
+
+[[category]]
+id = "creative"
+title = "Design, 3D and Charts"
+intro = "Design files, 3D editors, game engines and charts."
+
+[[category]]
+id = "other"
+title = "Maps, Analytics and Home"
+intro = "Everything that has no section of its own yet."

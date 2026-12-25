@@ -1,0 +1,10 @@
+name = "AntV Chart"
+repo = "https://github.com/antvis/mcp-server-chart"
+registry_type = "npm"
+package = "@antv/mcp-server-chart"
+transport = "stdio"
+registry_name = "io.github.antvis/mcp-server-chart"
+language = "typescript"
+category = "creative"
+official = true
+blurb = "Draws more than 25 chart types with AntV."

@@ -1,0 +1,11 @@
+name = "Angular CLI"
+repo = "https://github.com/angular/angular-cli"
+path = "packages/angular/cli"
+registry_type = "npm"
+package = "@angular/cli"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "code"
+official = true
+blurb = "Angular guidance, docs search and code migration through the ng command."

@@ -1,0 +1,10 @@
+name = "arXiv"
+repo = "https://github.com/blazickjp/arxiv-mcp-server"
+registry_type = "pypi"
+package = "arxiv-mcp-server"
+transport = "stdio"
+registry_name = "io.github.blazickjp/arxiv-mcp-server"
+language = "python"
+category = "files"
+official = false
+blurb = "Searches arXiv, downloads papers and reads them as text."

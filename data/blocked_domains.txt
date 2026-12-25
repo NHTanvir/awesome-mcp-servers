@@ -1,0 +1,22 @@
+# Link shorteners and MCP directories. An entry links the server's own repository.
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+lnkd.in
+linktr.ee
+glama.ai
+smithery.ai
+mcp.so
+pulsemcp.com
+mcpservers.org
+mcpmarket.com
+mcp.directory
+lobehub.com
+producthunt.com

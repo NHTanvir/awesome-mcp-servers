@@ -1,0 +1,10 @@
+name = "Apify"
+repo = "https://github.com/apify/apify-mcp-server"
+registry_type = "npm"
+package = "@apify/actors-mcp-server"
+transport = "stdio"
+registry_name = "com.apify/apify-mcp-server"
+language = "typescript"
+category = "search"
+official = true
+blurb = "Runs web scrapers from the Apify Store and returns their data."
