@@ -1,0 +1,11 @@
+name = "Supabase"
+repo = "https://github.com/supabase/mcp"
+path = "packages/mcp-server-supabase"
+registry_type = "npm"
+package = "@supabase/mcp-server-supabase"
+transport = "stdio"
+registry_name = "com.supabase/mcp"
+language = "typescript"
+category = "databases"
+official = true
+blurb = "Projects, tables, migrations, edge functions and logs in Supabase."

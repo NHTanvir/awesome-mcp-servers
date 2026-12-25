@@ -1,0 +1,10 @@
+name = "Atlassian"
+repo = "https://github.com/sooperset/mcp-atlassian"
+registry_type = "pypi"
+package = "mcp-atlassian"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "work"
+official = false
+blurb = "Jira and Confluence, on Cloud and on your own server."

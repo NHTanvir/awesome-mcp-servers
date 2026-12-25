@@ -1,0 +1,10 @@
+name = "Desktop Commander"
+repo = "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+registry_type = "npm"
+package = "@wonderwhy-er/desktop-commander"
+transport = "stdio"
+registry_name = "io.github.wonderwhy-er/desktop-commander"
+language = "javascript"
+category = "files"
+official = false
+blurb = "Runs terminal commands, manages processes and edits files on your computer."

@@ -1,0 +1,10 @@
+name = "Context7"
+repo = "https://github.com/upstash/context7"
+registry_type = "npm"
+package = "@upstash/context7-mcp"
+transport = "stdio"
+registry_name = "io.github.upstash/context7"
+language = "typescript"
+category = "code"
+official = true
+blurb = "Current documentation and code examples for a library, by version."

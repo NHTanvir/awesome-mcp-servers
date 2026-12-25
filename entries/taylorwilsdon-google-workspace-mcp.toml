@@ -1,0 +1,10 @@
+name = "Google Workspace"
+repo = "https://github.com/taylorwilsdon/google_workspace_mcp"
+registry_type = "pypi"
+package = "workspace-mcp"
+transport = "stdio"
+registry_name = "io.github.taylorwilsdon/workspace-mcp"
+language = "python"
+category = "work"
+official = false
+blurb = "Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks and Chat."
