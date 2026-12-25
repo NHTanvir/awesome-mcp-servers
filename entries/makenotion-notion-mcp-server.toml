@@ -1,0 +1,10 @@
+name = "Notion"
+repo = "https://github.com/makenotion/notion-mcp-server"
+registry_type = "npm"
+package = "@notionhq/notion-mcp-server"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "work"
+official = true
+blurb = "Pages, databases and comments through the Notion API."

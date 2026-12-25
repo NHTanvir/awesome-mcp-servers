@@ -1,0 +1,10 @@
+name = "Grafana"
+repo = "https://github.com/grafana/mcp-grafana"
+registry_type = "pypi"
+package = "mcp-grafana"
+transport = "stdio"
+registry_name = ""
+language = "go"
+category = "observability"
+official = true
+blurb = "Dashboards, data sources, alerts and incidents in Grafana."

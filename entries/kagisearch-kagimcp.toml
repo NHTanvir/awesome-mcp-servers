@@ -1,0 +1,10 @@
+name = "Kagi"
+repo = "https://github.com/kagisearch/kagimcp"
+registry_type = "pypi"
+package = "kagimcp"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "search"
+official = true
+blurb = "Search results and page summaries from Kagi."

@@ -1,0 +1,10 @@
+name = "Terraform"
+repo = "https://github.com/hashicorp/terraform-mcp-server"
+registry_type = "oci"
+package = "docker.io/hashicorp/terraform-mcp-server"
+transport = "stdio"
+registry_name = "io.github.hashicorp/terraform-mcp-server"
+language = "go"
+category = "cloud"
+official = true
+blurb = "Provider and module docs from the Terraform Registry, and HCP Terraform workspaces."

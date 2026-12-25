@@ -1,0 +1,10 @@
+name = "Home Assistant"
+repo = "https://github.com/homeassistant-ai/ha-mcp"
+registry_type = "pypi"
+package = "ha-mcp"
+transport = "stdio"
+registry_name = "io.github.homeassistant-ai/ha-mcp"
+language = "python"
+category = "other"
+official = false
+blurb = "Controls devices and writes automations in Home Assistant."

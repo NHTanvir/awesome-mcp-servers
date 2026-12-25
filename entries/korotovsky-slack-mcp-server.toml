@@ -1,0 +1,10 @@
+name = "Slack"
+repo = "https://github.com/korotovsky/slack-mcp-server"
+registry_type = "npm"
+package = "slack-mcp-server"
+transport = "stdio"
+registry_name = ""
+language = "go"
+category = "work"
+official = false
+blurb = "Channel history, threads and search in Slack without a workspace app."
