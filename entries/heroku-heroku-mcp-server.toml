@@ -1,0 +1,10 @@
+name = "Heroku"
+repo = "https://github.com/heroku/heroku-mcp-server"
+registry_type = "npm"
+package = "@heroku/mcp-server"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "cloud"
+official = true
+blurb = "Apps, dynos, add-ons, pipelines and logs on Heroku."

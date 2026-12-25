@@ -1,0 +1,10 @@
+name = "Excel"
+repo = "https://github.com/haris-musa/excel-mcp-server"
+registry_type = "pypi"
+package = "excel-mcp-server"
+transport = "stdio"
+registry_name = "io.github.haris-musa/excel-mcp-server"
+language = "python"
+category = "files"
+official = false
+blurb = "Creates and edits workbooks with formulas, charts and PivotTables, without Excel."
