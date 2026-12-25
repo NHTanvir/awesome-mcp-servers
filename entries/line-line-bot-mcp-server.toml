@@ -1,0 +1,10 @@
+name = "LINE"
+repo = "https://github.com/line/line-bot-mcp-server"
+registry_type = "npm"
+package = "@line/line-bot-mcp-server"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "work"
+official = true
+blurb = "Sends messages from a LINE Official Account and reads user profiles."

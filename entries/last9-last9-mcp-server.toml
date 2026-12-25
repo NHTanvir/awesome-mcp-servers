@@ -1,0 +1,10 @@
+name = "Last9"
+repo = "https://github.com/last9/last9-mcp-server"
+registry_type = "npm"
+package = "@last9/mcp-server"
+transport = "stdio"
+registry_name = "io.github.last9/last9-mcp-server"
+language = "go"
+category = "observability"
+official = true
+blurb = "Logs, metrics, traces and alerts from Last9."
