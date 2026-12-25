@@ -1,0 +1,10 @@
+name = "Exa"
+repo = "https://github.com/exa-labs/exa-mcp-server"
+registry_type = "npm"
+package = "exa-mcp-server"
+transport = "stdio"
+registry_name = "ai.exa/exa"
+language = "typescript"
+category = "search"
+official = true
+blurb = "Web search and page content from Exa."
