@@ -1,0 +1,485 @@
+{
+  "checked": "2026-12-23",
+  "entries": {
+    "ahujasid-mcp-for-blender": {
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-21T11:01:24Z",
+      "state": "ok"
+    },
+    "angular-angular-cli": {
+      "license": "MIT",
+      "pushed_at": "2026-12-18T22:13:57Z",
+      "state": "ok"
+    },
+    "antvis-mcp-server-chart": {
+      "license": "MIT",
+      "pushed_at": "2026-08-27T01:50:14Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "apify-apify-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T08:36:41Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "awslabs-mcp-aws-api": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T19:53:54Z",
+      "state": "ok"
+    },
+    "awslabs-mcp-aws-documentation": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T19:53:54Z",
+      "state": "ok"
+    },
+    "blazickjp-arxiv-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T23:48:47Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "brave-brave-search-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-20T01:10:00Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "brightdata-brightdata-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T07:32:16Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "buildkite-buildkite-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T05:16:31Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "bytebase-dbhub": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T06:54:49Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "chromedevtools-chrome-devtools-mcp": {
+      "license": "BSD-3-Clause",
+      "pushed_at": "2026-12-23T07:20:29Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "circleci-public-mcp-server-circleci": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-09T19:49:01Z",
+      "state": "ok"
+    },
+    "clickhouse-mcp-clickhouse": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T04:40:41Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "comet-ml-opik-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T06:45:01Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "containers-kubernetes-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T06:11:44Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "coplaydev-unity-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T07:42:13Z",
+      "state": "ok"
+    },
+    "couchbase-mcp-server-couchbase": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T04:43:32Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "crystaldba-postgres-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-11-30T06:07:31Z",
+      "state": "ok"
+    },
+    "cyanheads-git-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T19:07:52Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "cyanheads-pubmed-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T06:36:01Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "dbt-labs-dbt-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-16T23:07:37Z",
+      "state": "ok"
+    },
+    "domdomegg-airtable-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T01:44:58Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "exa-labs-exa-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-19T03:34:34Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "firebase-firebase-tools": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T09:12:15Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "firecrawl-firecrawl-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T23:54:34Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "flux159-mcp-server-kubernetes": {
+      "license": "MIT",
+      "pushed_at": "2026-12-07T05:14:25Z",
+      "state": "ok"
+    },
+    "getsentry-toolkit": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-23T01:19:34Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "github-github-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T09:16:24Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "glips-figma-context-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-20T06:26:13Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "googleanalytics-google-analytics-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T14:30:09Z",
+      "state": "ok"
+    },
+    "googleapis-mcp-toolbox": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T00:30:28Z",
+      "state": "ok"
+    },
+    "grafana-mcp-grafana": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T18:22:40Z",
+      "state": "ok"
+    },
+    "haris-musa-excel-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T07:20:19Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "hashicorp-terraform-mcp-server": {
+      "license": "MPL-2.0",
+      "pushed_at": "2026-12-21T19:11:13Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "heroku-heroku-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T05:49:47Z",
+      "state": "ok"
+    },
+    "homeassistant-ai-ha-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T08:40:40Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "ihor-sokoliuk-mcp-searxng": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T05:48:59Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "influxdata-influxdb3-mcp-server": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-23T05:54:41Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "jkawamoto-mcp-youtube-transcript": {
+      "license": "MIT",
+      "pushed_at": "2026-12-05T03:43:17Z",
+      "state": "ok"
+    },
+    "kagisearch-kagimcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-08T21:54:34Z",
+      "state": "ok"
+    },
+    "korotovsky-slack-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-07-16T17:14:22Z",
+      "state": "ok"
+    },
+    "last9-last9-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T09:03:50Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "line-line-bot-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T02:31:34Z",
+      "state": "ok"
+    },
+    "makenotion-notion-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-18T18:30:48Z",
+      "state": "ok"
+    },
+    "mapbox-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T04:05:23Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "markuspfundstein-mcp-obsidian": {
+      "license": "MIT",
+      "pushed_at": "2026-08-31T11:49:01Z",
+      "state": "ok"
+    },
+    "microsoft-markitdown": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T08:12:46Z",
+      "state": "ok"
+    },
+    "microsoft-mcp-azure": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T08:21:24Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "microsoft-playwright-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T03:55:23Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "mobile-next-mobile-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T16:42:52Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "modelcontextprotocol-servers-everything": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T03:41:25Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "modelcontextprotocol-servers-fetch": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T03:41:25Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "modelcontextprotocol-servers-filesystem": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T03:41:25Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "modelcontextprotocol-servers-git": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T03:41:25Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "modelcontextprotocol-servers-memory": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T03:41:25Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "modelcontextprotocol-servers-sequential-thinking": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T03:41:25Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "modelcontextprotocol-servers-time": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T03:41:25Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "mongodb-js-mongodb-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T23:14:24Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "motherduckdb-mcp-server-motherduck": {
+      "license": "MIT",
+      "pushed_at": "2026-11-14T04:51:26Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "neo4j-contrib-mcp-neo4j": {
+      "license": "MIT",
+      "pushed_at": "2026-09-09T16:31:34Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "neondatabase-mcp-server-neon": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T07:58:35Z",
+      "state": "ok"
+    },
+    "nhtanvir-docs-search-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-11T16:40:48Z",
+      "state": "ok"
+    },
+    "nhtanvir-sqlite-reader-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-11T16:40:38Z",
+      "state": "ok"
+    },
+    "nickclyde-duckduckgo-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-09-04T18:31:25Z",
+      "state": "ok"
+    },
+    "nrwl-nx-console": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T20:50:42Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "oraios-serena": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-23T01:06:10Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "perplexityai-modelcontextprotocol": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T23:29:18Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "pinecone-io-pinecone-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T04:37:44Z",
+      "state": "ok"
+    },
+    "postmanlabs-postman-mcp-server": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-03T15:50:33Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "pydantic-logfire-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-07-13T14:19:15Z",
+      "state": "ok"
+    },
+    "qdrant-mcp-server-qdrant": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T18:13:09Z",
+      "state": "ok"
+    },
+    "redis-mcp-redis": {
+      "license": "MIT",
+      "pushed_at": "2026-12-21T09:07:05Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "snyk-studio-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T15:14:19Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "softeria-ms-365-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T08:19:22Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "sonarsource-sonarqube-mcp-server": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-23T08:48:53Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "sooperset-mcp-atlassian": {
+      "license": "MIT",
+      "pushed_at": "2026-12-21T14:34:07Z",
+      "state": "ok"
+    },
+    "supabase-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T08:52:01Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "tavily-ai-tavily-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T18:22:23Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "taylorwilsdon-google-workspace-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T22:16:07Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "todoist-todoist-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T11:38:57Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "upstash-context7": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T14:23:12Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "wonderwhy-er-desktopcommandermcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-21T15:42:22Z",
+      "in_registry": true,
+      "state": "ok"
+    },
+    "zcaceres-markdownify-mcp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-21T22:10:04Z",
+      "state": "ok"
+    },
+    "zilliztech-claude-context": {
+      "license": "MIT",
+      "pushed_at": "2026-11-24T09:49:54Z",
+      "state": "ok"
+    }
+  }
+}
