@@ -1,0 +1,10 @@
+name = "PubMed"
+repo = "https://github.com/cyanheads/pubmed-mcp-server"
+registry_type = "npm"
+package = "@cyanheads/pubmed-mcp-server"
+transport = "stdio"
+registry_name = "io.github.cyanheads/pubmed-mcp-server"
+language = "typescript"
+category = "files"
+official = false
+blurb = "Searches PubMed and Europe PMC and fetches articles, full text and citations."

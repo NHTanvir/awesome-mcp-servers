@@ -1,0 +1,10 @@
+name = "dbt"
+repo = "https://github.com/dbt-labs/dbt-mcp"
+registry_type = "pypi"
+package = "dbt-mcp"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "databases"
+official = true
+blurb = "Models, lineage, metrics and commands of a dbt project."

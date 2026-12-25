@@ -1,0 +1,10 @@
+name = "Git MCP Server"
+repo = "https://github.com/cyanheads/git-mcp-server"
+registry_type = "npm"
+package = "@cyanheads/git-mcp-server"
+transport = "stdio"
+registry_name = "io.github.cyanheads/git-mcp-server"
+language = "typescript"
+category = "code"
+official = false
+blurb = "Clone, branch, merge, rebase, stash and worktree commands for local repositories."
