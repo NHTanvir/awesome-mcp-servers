@@ -1,0 +1,10 @@
+name = "MCP Toolbox for Databases"
+repo = "https://github.com/googleapis/mcp-toolbox"
+registry_type = "npm"
+package = "@toolbox-sdk/server"
+transport = "stdio"
+registry_name = ""
+language = "go"
+category = "databases"
+official = true
+blurb = "Google's server for many databases, with tools that you define in YAML."
