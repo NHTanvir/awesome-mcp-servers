@@ -1,0 +1,10 @@
+name = "InfluxDB 3"
+repo = "https://github.com/influxdata/influxdb3_mcp_server"
+registry_type = "npm"
+package = "@influxdata/influxdb3-mcp-server"
+transport = "stdio"
+registry_name = "io.github.influxdata/influxdb3-mcp-server"
+language = "typescript"
+category = "databases"
+official = true
+blurb = "Queries, writes and manages InfluxDB 3 databases."

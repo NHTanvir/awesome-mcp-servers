@@ -1,0 +1,10 @@
+name = "SearXNG"
+repo = "https://github.com/ihor-sokoliuk/mcp-searxng"
+registry_type = "npm"
+package = "mcp-searxng"
+transport = "stdio"
+registry_name = "io.github.ihor-sokoliuk/mcp-searxng"
+language = "typescript"
+category = "search"
+official = false
+blurb = "Web search through a SearXNG instance that you choose."

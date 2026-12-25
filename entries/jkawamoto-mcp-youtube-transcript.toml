@@ -1,0 +1,10 @@
+name = "YouTube Transcript"
+repo = "https://github.com/jkawamoto/mcp-youtube-transcript"
+registry_type = "pypi"
+package = "mcp-youtube-transcript"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "files"
+official = false
+blurb = "Gets the transcript of a YouTube video."
