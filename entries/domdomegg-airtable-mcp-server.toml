@@ -1,0 +1,10 @@
+name = "Airtable"
+repo = "https://github.com/domdomegg/airtable-mcp-server"
+registry_type = "npm"
+package = "airtable-mcp-server"
+transport = "stdio"
+registry_name = "io.github.domdomegg/airtable-mcp-server"
+language = "typescript"
+category = "work"
+official = false
+blurb = "Reads and writes Airtable bases, tables and records."

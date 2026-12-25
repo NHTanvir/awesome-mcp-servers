@@ -1,0 +1,10 @@
+name = "Firecrawl"
+repo = "https://github.com/firecrawl/firecrawl-mcp-server"
+registry_type = "npm"
+package = "firecrawl-mcp"
+transport = "stdio"
+registry_name = "io.github.firecrawl/firecrawl-mcp-server"
+language = "javascript"
+category = "search"
+official = true
+blurb = "Searches, scrapes and crawls sites into clean text."

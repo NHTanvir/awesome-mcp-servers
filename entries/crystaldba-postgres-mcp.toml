@@ -1,0 +1,10 @@
+name = "Postgres MCP Pro"
+repo = "https://github.com/crystaldba/postgres-mcp"
+registry_type = "pypi"
+package = "postgres-mcp"
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "databases"
+official = false
+blurb = "Runs SQL and recommends indexes, with health checks for a PostgreSQL server."

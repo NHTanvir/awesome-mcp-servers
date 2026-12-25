@@ -1,0 +1,10 @@
+name = "Kubernetes by kubectl"
+repo = "https://github.com/Flux159/mcp-server-kubernetes"
+registry_type = "npm"
+package = "mcp-server-kubernetes"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "cloud"
+official = false
+blurb = "Manages a cluster through your kubectl and Helm setup."

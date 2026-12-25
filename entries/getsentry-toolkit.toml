@@ -1,0 +1,11 @@
+name = "Sentry"
+repo = "https://github.com/getsentry/toolkit"
+path = "packages/mcp-server"
+registry_type = "npm"
+package = "@sentry/mcp-server"
+transport = "stdio"
+registry_name = "io.github.getsentry/sentry-mcp"
+language = "typescript"
+category = "observability"
+official = true
+blurb = "Issues, events and traces from Sentry."

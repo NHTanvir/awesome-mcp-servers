@@ -1,0 +1,10 @@
+name = "Kubernetes and OpenShift"
+repo = "https://github.com/containers/kubernetes-mcp-server"
+registry_type = "npm"
+package = "kubernetes-mcp-server"
+transport = "stdio"
+registry_name = "io.github.containers/kubernetes-mcp-server"
+language = "go"
+category = "cloud"
+official = false
+blurb = "Talks to the cluster API directly, without kubectl, for Kubernetes and OpenShift."

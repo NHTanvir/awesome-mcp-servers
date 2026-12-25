@@ -1,0 +1,10 @@
+name = "Buildkite"
+repo = "https://github.com/buildkite/buildkite-mcp-server"
+registry_type = "oci"
+package = "docker.io/buildkite/mcp-server"
+transport = "stdio"
+registry_name = "io.github.buildkite/buildkite-mcp-server"
+language = "go"
+category = "code"
+official = true
+blurb = "Pipelines, builds, jobs, logs and tests from Buildkite."

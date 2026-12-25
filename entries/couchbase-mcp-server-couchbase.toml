@@ -1,0 +1,10 @@
+name = "Couchbase"
+repo = "https://github.com/couchbase/mcp-server-couchbase"
+registry_type = "pypi"
+package = "couchbase-mcp-server"
+transport = "stdio"
+registry_name = "io.github.couchbase/mcp-server-couchbase"
+language = "python"
+category = "databases"
+official = true
+blurb = "Explores scopes and collections and runs SQL++ in Couchbase."

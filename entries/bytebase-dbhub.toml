@@ -1,0 +1,10 @@
+name = "DBHub"
+repo = "https://github.com/bytebase/dbhub"
+registry_type = "npm"
+package = "@bytebase/dbhub"
+transport = "stdio"
+registry_name = "io.github.bytebase/dbhub"
+language = "typescript"
+category = "databases"
+official = true
+blurb = "One server for PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, ClickHouse and SQLite."

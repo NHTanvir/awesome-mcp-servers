@@ -1,0 +1,10 @@
+name = "Opik"
+repo = "https://github.com/comet-ml/opik-mcp"
+registry_type = "pypi"
+package = "opik-mcp"
+transport = "stdio"
+registry_name = "io.github.comet-ml/opik-mcp"
+language = "python"
+category = "observability"
+official = true
+blurb = "Traces, experiments, datasets and prompts from Opik."

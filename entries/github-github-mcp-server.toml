@@ -1,0 +1,10 @@
+name = "GitHub"
+repo = "https://github.com/github/github-mcp-server"
+registry_type = "oci"
+package = "ghcr.io/github/github-mcp-server"
+transport = "stdio"
+registry_name = "io.github.github/github-mcp-server"
+language = "go"
+category = "code"
+official = true
+blurb = "Repositories, issues, pull requests, Actions and code security on GitHub."

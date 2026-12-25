@@ -1,0 +1,11 @@
+name = "Firebase"
+repo = "https://github.com/firebase/firebase-tools"
+path = "src/mcp"
+registry_type = "npm"
+package = "firebase-tools"
+transport = "stdio"
+registry_name = "io.github.firebase/firebase-mcp"
+language = "typescript"
+category = "cloud"
+official = true
+blurb = "Projects, Firestore, Authentication and rules, through the Firebase CLI."
