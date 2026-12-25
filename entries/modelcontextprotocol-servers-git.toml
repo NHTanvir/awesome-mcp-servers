@@ -1,0 +1,11 @@
+name = "Git"
+repo = "https://github.com/modelcontextprotocol/servers"
+path = "src/git"
+registry_type = "pypi"
+package = "mcp-server-git"
+transport = "stdio"
+registry_name = "io.github.modelcontextprotocol/server-git"
+language = "python"
+category = "reference"
+official = true
+blurb = "Status, diff, log, commit and branch commands for a local repository."

@@ -1,0 +1,10 @@
+name = "Mobile MCP"
+repo = "https://github.com/mobile-next/mobile-mcp"
+registry_type = "npm"
+package = "@mobilenext/mobile-mcp"
+transport = "stdio"
+registry_name = "io.github.mobile-next/mobile-mcp"
+language = "typescript"
+category = "browsers"
+official = true
+blurb = "Taps, types and takes screenshots in iOS and Android apps, on devices or simulators."

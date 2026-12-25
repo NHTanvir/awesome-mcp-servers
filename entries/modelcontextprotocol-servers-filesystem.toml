@@ -1,0 +1,11 @@
+name = "Filesystem"
+repo = "https://github.com/modelcontextprotocol/servers"
+path = "src/filesystem"
+registry_type = "npm"
+package = "@modelcontextprotocol/server-filesystem"
+transport = "stdio"
+registry_name = "io.github.modelcontextprotocol/server-filesystem"
+language = "typescript"
+category = "reference"
+official = true
+blurb = "Reads, writes, moves and searches files inside the folders you allow."
