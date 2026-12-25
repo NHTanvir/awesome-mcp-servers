@@ -1,0 +1,10 @@
+name = "SonarQube"
+repo = "https://github.com/SonarSource/sonarqube-mcp-server"
+registry_type = "oci"
+package = "docker.io/sonarsource/sonarqube-mcp"
+transport = "stdio"
+registry_name = "io.github.SonarSource/sonarqube-mcp-server"
+language = "java"
+category = "code"
+official = true
+blurb = "Code quality and security findings from SonarQube Server or Cloud."
