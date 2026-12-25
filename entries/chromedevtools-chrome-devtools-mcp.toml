@@ -1,0 +1,10 @@
+name = "Chrome DevTools"
+repo = "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+registry_type = "npm"
+package = "chrome-devtools-mcp"
+transport = "stdio"
+registry_name = "io.github.ChromeDevTools/chrome-devtools-mcp"
+language = "typescript"
+category = "browsers"
+official = true
+blurb = "Clicks, debugs and profiles pages in a live Chrome."
