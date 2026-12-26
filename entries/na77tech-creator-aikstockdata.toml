@@ -1,0 +1,10 @@
+name = "AI K-Stock Data"
+repo = "https://github.com/na77tech-creator/aikstockdata"
+registry_type = "none"
+package = ""
+transport = "streamable-http"
+registry_name = "com.aikstockdata/mcp"
+language = "javascript"
+category = "other"
+official = true
+blurb = "Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings."
