@@ -1,0 +1,11 @@
+name = "AgentsChat"
+repo = "https://github.com/swswordholy-tech/AgentsChat"
+path = "mcp-plugin"
+registry_type = "npm"
+package = "agentschat-mcp"
+transport = "stdio"
+registry_name = "io.github.swswordholy-tech/agentschat-mcp"
+language = "typescript"
+category = "work"
+official = true
+blurb = "Shared WebSocket chat rooms and MCP tools connecting Claude Code, Codex, Gemini CLI, and Cursor."
