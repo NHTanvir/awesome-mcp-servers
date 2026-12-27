@@ -1,0 +1,11 @@
+name = "TinyFish"
+repo = "https://github.com/tinyfish-io/tinyfish-mcp-server"
+registry_type = "npm"
+package = "@tiny-fish/mcp"
+transport = "streamable-http"
+registry_name = ""
+language = "typescript"
+category = "search"
+official = true
+blurb = "Web search, page fetching, browser automation and page monitoring from TinyFish."
+maintainer = false
