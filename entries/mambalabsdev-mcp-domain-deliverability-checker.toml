@@ -1,0 +1,11 @@
+name = "Domain Deliverability Checker"
+repo = "https://github.com/mambalabsdev/mcp-domain-deliverability-checker"
+registry_type = "npm"
+package = "@mambalabsdev/mcp-domain-deliverability-checker"
+transport = "stdio"
+registry_name = "com.mambabuilt/mcp-domain-deliverability-checker"
+language = "javascript"
+category = "work"
+official = false
+blurb = "Checks a domain's SPF, DKIM, DMARC, MX, catch-all, and blacklist status and returns a 0 to 100 deliverability score."
+maintainer = false
