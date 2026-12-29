@@ -1,0 +1,11 @@
+name = "NeoMundi Measurement"
+repo = "https://github.com/neomundi-io/neomundi-measurement-mcp"
+registry_type = "mcpb"
+package = "https://github.com/neomundi-io/neomundi-measurement-mcp/releases/download/v0.3.1/neomundi-measurement-mcp-0.3.1.mcpb"
+transport = "stdio"
+registry_name = "io.github.neomundi-io/measurement"
+language = "javascript"
+category = "observability"
+official = true
+blurb = "Measures an AI response and reports available signals, their sources and reasons for missing values."
+maintainer = false
