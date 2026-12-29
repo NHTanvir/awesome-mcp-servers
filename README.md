@@ -89,6 +89,7 @@ Read schemas and run queries. Give the server a read-only account when you can.
 - [Redis](https://github.com/redis/mcp-redis) - Reads, writes and searches data in Redis. PyPI `redis-mcp-server`, MIT, Python, official, in the MCP registry.
 - [SQLite Reader](https://github.com/NHTanvir/sqlite-reader-mcp) - Explores a SQLite file and runs SELECT queries; every write is refused. Install from source, MIT, Python, (maintainer).
 - [Supabase](https://github.com/supabase/mcp/tree/HEAD/packages/mcp-server-supabase) - Projects, tables, migrations, edge functions and logs in Supabase. npm `@supabase/mcp-server-supabase`, Apache-2.0, TypeScript, official, in the MCP registry.
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ## Cloud and Infrastructure
 
