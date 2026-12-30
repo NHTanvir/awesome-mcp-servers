@@ -1,0 +1,11 @@
+name = "TokPortal"
+repo = "https://github.com/tokportal/tokportal-mcp"
+registry_type = "npm"
+package = "tokportal-mcp"
+transport = "stdio"
+registry_name = "com.tokportal/mcp"
+language = "typescript"
+category = "other"
+official = true
+blurb = "Schedules posts and tracks results on TikTok and Instagram accounts operated by human managers."
+maintainer = false
