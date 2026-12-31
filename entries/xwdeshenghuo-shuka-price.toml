@@ -1,0 +1,11 @@
+name = "Shuka Price"
+repo = "https://github.com/xwdeshenghuo/shuka-price"
+registry_type = "none"
+package = ""
+transport = "streamable-http"
+registry_name = "com.shukaplanet/shuka-price"
+language = "javascript"
+category = "other"
+official = false
+blurb = "Compares AI subscription prices across Chinese market samples, with source and check-date notes."
+maintainer = false
