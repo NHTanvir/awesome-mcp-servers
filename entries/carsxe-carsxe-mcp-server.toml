@@ -1,0 +1,11 @@
+name = "CarsXE"
+repo = "https://github.com/carsxe/carsxe-mcp-server"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = "io.github.carsxe/carsxe-mcp"
+language = "typescript"
+category = "other"
+official = true
+blurb = "Decodes VINs and license plates and looks up vehicle specifications, history, recalls and market values."
+maintainer = false
