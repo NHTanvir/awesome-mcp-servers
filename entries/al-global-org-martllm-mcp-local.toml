@@ -1,0 +1,11 @@
+name = "MartLLM"
+repo = "https://github.com/AL-Global-Org/martllm-mcp-local"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "javascript"
+category = "creative"
+official = true
+blurb = "Lists and prices picture, video, music and speech models on MartLLM and runs a generation that can be capped at its quoted price."
+maintainer = false
