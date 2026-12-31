@@ -1,0 +1,11 @@
+name = "MCP Score"
+repo = "https://github.com/banderBR/mcp-score"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "code"
+official = false
+blurb = "Audits an MCP server and scores quality and security out of 100, with findings."
+maintainer = false
