@@ -1,0 +1,12 @@
+name = "Kylrix"
+repo = "https://github.com/Kylrix/kylrix"
+path = "packages/cli"
+registry_type = "npm"
+package = "@kylrix/cli"
+transport = "stdio"
+registry_name = ""
+language = "typescript"
+category = "work"
+official = true
+blurb = "Local-first secrets vault and persistent agent memory through the kylrix CLI and MCP server."
+maintainer = false
