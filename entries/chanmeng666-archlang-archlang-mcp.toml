@@ -1,0 +1,12 @@
+name = "ArchLang"
+repo = "https://github.com/ChanMeng666/archlang"
+path = "packages/mcp"
+registry_type = "npm"
+package = "@chanmeng666/archlang-mcp"
+transport = "stdio"
+registry_name = "io.github.ChanMeng666/archlang-mcp"
+language = "typescript"
+category = "creative"
+official = false
+blurb = "Turns plain-text floor plans into dimensioned SVG drawings and checks areas, reachability and clearances."
+maintainer = false
