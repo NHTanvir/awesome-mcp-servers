@@ -1,0 +1,10 @@
+name = "CiteCheck Poly MCP"
+repo = "https://github.com/chuktaiwai/citecheck-poly-mcp"
+registry_type = "none"
+package = ""
+transport = "streamable-http"
+registry_name = "io.github.chuktaiwai/citecheck-poly-mcp"
+language = "javascript"
+category = "search"
+official = false
+blurb = "Academic DOI checks, HK tenders, Polymarket spreads, plus x402 v2 Base USDC Web-to-Markdown and DNS/TLS recon."
