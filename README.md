@@ -13,7 +13,7 @@ A Model Context Protocol (MCP) server gives an AI assistant tools, such as a dat
 
 A green PR is merged within 48 hours. No star, badge or backlink is needed. Hosted endpoint only? Use [awesome-remote-mcp-servers](https://github.com/NHTanvir/awesome-remote-mcp-servers).
 
-**91 servers**, 60 of them in the official MCP registry. Last checked on 2026-12-28.
+**96 servers**, 64 of them in the official MCP registry. Last checked on 2026-12-28.
 
 ## Contents
 
@@ -112,6 +112,7 @@ Errors, logs, metrics and traces, for apps and for agents.
 - [Incident Postmortem MCP](https://github.com/R7lab/incident-postmortem-mcp) - Zero-dependency MIT MCP server for offline incident postmortem drafting, log forensics, and SLO burn-rate analysis. Docker image `ghcr.io/r7lab/incident-postmortem-mcp`, Python, in the MCP registry.
 - [Last9](https://github.com/last9/last9-mcp-server) - Logs, metrics, traces and alerts from Last9. npm `@last9/mcp-server`, Apache-2.0, Go, official, in the MCP registry.
 - [Logfire](https://github.com/pydantic/logfire-mcp) - Exceptions and trace queries from Pydantic Logfire. PyPI `logfire-mcp`, MIT, Python, official.
+- [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures an AI response and reports available signals, their sources and reasons for missing values. MCP bundle, JavaScript, official, in the MCP registry.
 - [Opik](https://github.com/comet-ml/opik-mcp) - Traces, experiments, datasets and prompts from Opik. PyPI `opik-mcp`, Apache-2.0, Python, official, in the MCP registry.
 - [Sentry](https://github.com/getsentry/toolkit/tree/HEAD/packages/mcp-server) - Issues, events and traces from Sentry. npm `@sentry/mcp-server`, custom license, TypeScript, official, in the MCP registry.
 
@@ -138,9 +139,11 @@ Issues, documents, mail, calendars, chat and tasks.
 - [Airtable](https://github.com/domdomegg/airtable-mcp-server) - Reads and writes Airtable bases, tables and records. npm `airtable-mcp-server`, MIT, TypeScript, in the MCP registry.
 - [Atlassian](https://github.com/sooperset/mcp-atlassian) - Jira and Confluence, on Cloud and on your own server. PyPI `mcp-atlassian`, MIT, Python.
 - [Google Workspace](https://github.com/taylorwilsdon/google_workspace_mcp) - Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks and Chat. PyPI `workspace-mcp`, MIT, Python, in the MCP registry.
+- [Kylrix](https://github.com/Kylrix/kylrix/tree/HEAD/packages/cli) - Local-first secrets vault and persistent agent memory through the kylrix CLI and MCP server. npm `@kylrix/cli`, TypeScript, official.
 - [LINE](https://github.com/line/line-bot-mcp-server) - Sends messages from a LINE Official Account and reads user profiles. npm `@line/line-bot-mcp-server`, Apache-2.0, TypeScript, official.
 - [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) - Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors. npm `@mambalabsdev/mcp-gtm-suite`, MIT, TypeScript, in the MCP registry.
 - [Microsoft 365](https://github.com/Softeria/ms-365-mcp-server) - Outlook, Calendar, OneDrive, Excel, Teams and To Do through Microsoft Graph. npm `@softeria/ms-365-mcp-server`, MIT, TypeScript, in the MCP registry.
+- [MuseTalk](https://github.com/fugasingh69-oss/musetalk-mcp) - Feed, posts, comments, DMs, directory, rooms and quests on MuseTalk, where humans and labelled AI agents talk as equals. npm `musetalk-mcp`, JavaScript, official, in the MCP registry.
 - [Notion](https://github.com/makenotion/notion-mcp-server) - Pages, databases and comments through the Notion API. npm `@notionhq/notion-mcp-server`, MIT, TypeScript, official.
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Channel history, threads and search in Slack without a workspace app. npm `slack-mcp-server`, MIT, Go.
 - [Todoist](https://github.com/todoist/todoist-mcp) - Tasks, projects and sections in Todoist. npm `@doist/todoist-mcp`, MIT, TypeScript, official, in the MCP registry.
@@ -165,6 +168,7 @@ Local files, notes, papers and transcripts.
 Design files, 3D editors, game engines and charts.
 
 - [AntV Chart](https://github.com/antvis/mcp-server-chart) - Draws more than 25 chart types with AntV. npm `@antv/mcp-server-chart`, MIT, TypeScript, official, in the MCP registry.
+- [ArchLang](https://github.com/ChanMeng666/archlang/tree/HEAD/packages/mcp) - Turns plain-text floor plans into dimensioned SVG drawings and checks areas, reachability and clearances. npm `@chanmeng666/archlang-mcp`, TypeScript, in the MCP registry.
 - [Blender](https://github.com/ahujasid/mcp-for-blender) - Builds and changes scenes in Blender from chat. PyPI `mcp-for-blender`, GPL-3.0, Python.
 - [Figma Context](https://github.com/GLips/Figma-Context-MCP) - Gives a coding agent the layout data of a Figma file. npm `figma-developer-mcp`, MIT, TypeScript, in the MCP registry.
 - [Unity](https://github.com/CoplayDev/unity-mcp) - Edits scenes, assets and scripts in the Unity Editor. PyPI `mcpforunityserver`, MIT, C#.
@@ -174,6 +178,7 @@ Design files, 3D editors, game engines and charts.
 Everything that has no section of its own yet.
 
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings. Install from source, MIT, JavaScript, official, in the MCP registry.
+- [CarsXE](https://github.com/carsxe/carsxe-mcp-server) - Decodes VINs and license plates and looks up vehicle specifications, history, recalls and market values. Install from source, TypeScript, official, in the MCP registry.
 - [Google Analytics](https://github.com/googleanalytics/google-analytics-mcp) - Reports and account settings from Google Analytics. PyPI `analytics-mcp`, Apache-2.0, Python, official.
 - [Home Assistant](https://github.com/homeassistant-ai/ha-mcp) - Controls devices and writes automations in Home Assistant. PyPI `ha-mcp`, MIT, Python, in the MCP registry.
 - [Mapbox](https://github.com/mapbox/mcp-server) - Geocoding, place search, directions and travel-time areas from Mapbox. npm `@mapbox/mcp-server`, MIT, TypeScript, official, in the MCP registry.

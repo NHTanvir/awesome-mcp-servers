@@ -7,6 +7,7 @@ Everything that has no section of its own yet.
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
 | [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) | Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings. | Install from source | MIT | `com.aikstockdata/mcp` | ok |
+| [CarsXE](https://github.com/carsxe/carsxe-mcp-server) | Decodes VINs and license plates and looks up vehicle specifications, history, recalls and market values. | Install from source |  | `io.github.carsxe/carsxe-mcp` | unchecked |
 | [Google Analytics](https://github.com/googleanalytics/google-analytics-mcp) | Reports and account settings from Google Analytics. | PyPI `analytics-mcp` | Apache-2.0 |  | ok |
 | [Home Assistant](https://github.com/homeassistant-ai/ha-mcp) | Controls devices and writes automations in Home Assistant. | PyPI `ha-mcp` | MIT | `io.github.homeassistant-ai/ha-mcp` | ok |
 | [Mapbox](https://github.com/mapbox/mcp-server) | Geocoding, place search, directions and travel-time areas from Mapbox. | npm `@mapbox/mcp-server` | MIT | `io.github.mapbox/mcp-server` | ok |

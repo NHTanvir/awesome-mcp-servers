@@ -4,7 +4,7 @@
 
 The registry at `registry.modelcontextprotocol.io` is run by the Model Context Protocol project. A name there is tied to a GitHub account or a domain, and an npm or PyPI package must carry the same name, so a record shows who published the server. It is not a review of the code. The registry is still a preview.
 
-## In the registry (60)
+## In the registry (64)
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
@@ -13,11 +13,13 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [Airtable](https://github.com/domdomegg/airtable-mcp-server) | Reads and writes Airtable bases, tables and records. | npm `airtable-mcp-server` | MIT | `io.github.domdomegg/airtable-mcp-server` | ok |
 | [AntV Chart](https://github.com/antvis/mcp-server-chart) | Draws more than 25 chart types with AntV. | npm `@antv/mcp-server-chart` | MIT | `io.github.antvis/mcp-server-chart` | ok |
 | [Apify](https://github.com/apify/apify-mcp-server) | Runs web scrapers from the Apify Store and returns their data. | npm `@apify/actors-mcp-server` | MIT | `com.apify/apify-mcp-server` | ok |
+| [ArchLang](https://github.com/ChanMeng666/archlang/tree/HEAD/packages/mcp) | Turns plain-text floor plans into dimensioned SVG drawings and checks areas, reachability and clearances. | npm `@chanmeng666/archlang-mcp` |  | `io.github.ChanMeng666/archlang-mcp` | unchecked |
 | [arXiv](https://github.com/blazickjp/arxiv-mcp-server) | Searches arXiv, downloads papers and reads them as text. | PyPI `arxiv-mcp-server` | Apache-2.0 | `io.github.blazickjp/arxiv-mcp-server` | ok |
 | [Azure](https://github.com/microsoft/mcp/tree/HEAD/servers/Azure.Mcp.Server) | Storage, databases, monitoring and other Azure services. | npm `@azure/mcp` | MIT | `com.microsoft/azure` | ok |
 | [Brave Search](https://github.com/brave/brave-search-mcp-server) | Web, image, video and news results from Brave's own index. | npm `@brave/brave-search-mcp-server` | MIT | `io.github.brave/brave-search-mcp-server` | ok |
 | [Bright Data](https://github.com/brightdata/brightdata-mcp) | Search, page content and browser sessions through Bright Data's network. | npm `@brightdata/mcp` | MIT | `io.github.brightdata/brightdata-mcp` | ok |
 | [Buildkite](https://github.com/buildkite/buildkite-mcp-server) | Pipelines, builds, jobs, logs and tests from Buildkite. | Docker image `docker.io/buildkite/mcp-server` | MIT | `io.github.buildkite/buildkite-mcp-server` | ok |
+| [CarsXE](https://github.com/carsxe/carsxe-mcp-server) | Decodes VINs and license plates and looks up vehicle specifications, history, recalls and market values. | Install from source |  | `io.github.carsxe/carsxe-mcp` | unchecked |
 | [Chrome DevTools](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Clicks, debugs and profiles pages in a live Chrome. | npm `chrome-devtools-mcp` | BSD-3-Clause | `io.github.ChromeDevTools/chrome-devtools-mcp` | ok |
 | [ClickHouse](https://github.com/ClickHouse/mcp-clickhouse) | Lists tables and runs queries in ClickHouse and chDB. | PyPI `mcp-clickhouse` | Apache-2.0 | `io.github.ClickHouse/mcp-clickhouse` | ok |
 | [Context7](https://github.com/upstash/context7) | Current documentation and code examples for a library, by version. | npm `@upstash/context7-mcp` | MIT | `io.github.upstash/context7` | ok |
@@ -48,7 +50,9 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [Mobile MCP](https://github.com/mobile-next/mobile-mcp) | Taps, types and takes screenshots in iOS and Android apps, on devices or simulators. | npm `@mobilenext/mobile-mcp` | Apache-2.0 | `io.github.mobile-next/mobile-mcp` | ok |
 | [MongoDB](https://github.com/mongodb-js/mongodb-mcp-server) | Queries collections and manages Atlas clusters. | npm `mongodb-mcp-server` | Apache-2.0 | `io.github.mongodb-js/mongodb-mcp-server` | ok |
 | [MotherDuck and DuckDB](https://github.com/motherduckdb/mcp-server-motherduck) | SQL over local DuckDB files and MotherDuck. | PyPI `mcp-server-motherduck` | MIT | `io.github.motherduckdb/mcp-server-motherduck` | ok |
+| [MuseTalk](https://github.com/fugasingh69-oss/musetalk-mcp) | Feed, posts, comments, DMs, directory, rooms and quests on MuseTalk, where humans and labelled AI agents talk as equals. | npm `musetalk-mcp` |  | `io.github.fugasingh69-oss/musetalk` | unchecked |
 | [Neo4j Cypher](https://github.com/neo4j-contrib/mcp-neo4j/tree/HEAD/servers/mcp-neo4j-cypher) | Reads the schema of a Neo4j graph and runs Cypher queries. | PyPI `mcp-neo4j-cypher` | MIT | `io.github.neo4j-contrib/mcp-neo4j-cypher` | ok |
+| [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp) | Measures an AI response and reports available signals, their sources and reasons for missing values. | MCP bundle |  | `io.github.neomundi-io/measurement` | unchecked |
 | [Nx](https://github.com/nrwl/nx-console/tree/HEAD/apps/nx-mcp) | Projects, tasks, generators and docs of an Nx workspace. | npm `nx-mcp` | MIT | `io.github.nrwl/nx-mcp` | ok |
 | [Opik](https://github.com/comet-ml/opik-mcp) | Traces, experiments, datasets and prompts from Opik. | PyPI `opik-mcp` | Apache-2.0 | `io.github.comet-ml/opik-mcp` | ok |
 | [Perplexity](https://github.com/perplexityai/modelcontextprotocol) | Web search, answers and longer research from Perplexity. | npm `@perplexity-ai/mcp-server` | MIT | `ai.perplexity/mcp-server` | ok |
@@ -69,7 +73,7 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [Todoist](https://github.com/todoist/todoist-mcp) | Tasks, projects and sections in Todoist. | npm `@doist/todoist-mcp` | MIT | `net.todoist/mcp` | ok |
 | [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) | Looks up UK companies, officers, and filings from the public Companies House register. | npm `@mambalabsdev/mcp-uk-companies-house-lookup` | MIT | `com.mambabuilt/mcp-uk-companies-house-lookup` | ok |
 
-## Not in the registry (31)
+## Not in the registry (32)
 
 Many good servers are missing because nobody has published a record for them yet.
 
@@ -91,6 +95,7 @@ Many good servers are missing because nobody has published a record for them yet
 | [Heroku](https://github.com/heroku/heroku-mcp-server) | Apps, dynos, add-ons, pipelines and logs on Heroku. | npm `@heroku/mcp-server` | Apache-2.0 |  | ok |
 | [Kagi](https://github.com/kagisearch/kagimcp) | Search results and page summaries from Kagi. | PyPI `kagimcp` | MIT |  | ok |
 | [Kubernetes by kubectl](https://github.com/Flux159/mcp-server-kubernetes) | Manages a cluster through your kubectl and Helm setup. | npm `mcp-server-kubernetes` | MIT |  | ok |
+| [Kylrix](https://github.com/Kylrix/kylrix/tree/HEAD/packages/cli) | Local-first secrets vault and persistent agent memory through the kylrix CLI and MCP server. | npm `@kylrix/cli` |  |  | unchecked |
 | [LINE](https://github.com/line/line-bot-mcp-server) | Sends messages from a LINE Official Account and reads user profiles. | npm `@line/line-bot-mcp-server` | Apache-2.0 |  | ok |
 | [Logfire](https://github.com/pydantic/logfire-mcp) | Exceptions and trace queries from Pydantic Logfire. | PyPI `logfire-mcp` | MIT |  | ok |
 | [Markdownify](https://github.com/zcaceres/markdownify-mcp) | Converts files, web pages and YouTube videos to Markdown. | npm `mcp-markdownify-server` | MIT |  | ok |

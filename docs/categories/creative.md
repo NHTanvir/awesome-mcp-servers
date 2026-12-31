@@ -7,6 +7,7 @@ Design files, 3D editors, game engines and charts.
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
 | [AntV Chart](https://github.com/antvis/mcp-server-chart) | Draws more than 25 chart types with AntV. | npm `@antv/mcp-server-chart` | MIT | `io.github.antvis/mcp-server-chart` | ok |
+| [ArchLang](https://github.com/ChanMeng666/archlang/tree/HEAD/packages/mcp) | Turns plain-text floor plans into dimensioned SVG drawings and checks areas, reachability and clearances. | npm `@chanmeng666/archlang-mcp` |  | `io.github.ChanMeng666/archlang-mcp` | unchecked |
 | [Blender](https://github.com/ahujasid/mcp-for-blender) | Builds and changes scenes in Blender from chat. | PyPI `mcp-for-blender` | GPL-3.0 |  | ok |
 | [Figma Context](https://github.com/GLips/Figma-Context-MCP) | Gives a coding agent the layout data of a Figma file. | npm `figma-developer-mcp` | MIT | `io.github.GLips/Figma-Context-MCP` | ok |
 | [Unity](https://github.com/CoplayDev/unity-mcp) | Edits scenes, assets and scripts in the Unity Editor. | PyPI `mcpforunityserver` | MIT |  | ok |

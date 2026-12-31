@@ -10,5 +10,6 @@ Errors, logs, metrics and traces, for apps and for agents.
 | [Incident Postmortem MCP](https://github.com/R7lab/incident-postmortem-mcp) | Zero-dependency MIT MCP server for offline incident postmortem drafting, log forensics, and SLO burn-rate analysis. | Docker image `ghcr.io/r7lab/incident-postmortem-mcp` |  | `io.github.R7lab/incident-postmortem-mcp` | unchecked |
 | [Last9](https://github.com/last9/last9-mcp-server) | Logs, metrics, traces and alerts from Last9. | npm `@last9/mcp-server` | Apache-2.0 | `io.github.last9/last9-mcp-server` | ok |
 | [Logfire](https://github.com/pydantic/logfire-mcp) | Exceptions and trace queries from Pydantic Logfire. | PyPI `logfire-mcp` | MIT |  | ok |
+| [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp) | Measures an AI response and reports available signals, their sources and reasons for missing values. | MCP bundle |  | `io.github.neomundi-io/measurement` | unchecked |
 | [Opik](https://github.com/comet-ml/opik-mcp) | Traces, experiments, datasets and prompts from Opik. | PyPI `opik-mcp` | Apache-2.0 | `io.github.comet-ml/opik-mcp` | ok |
 | [Sentry](https://github.com/getsentry/toolkit/tree/HEAD/packages/mcp-server) | Issues, events and traces from Sentry. | npm `@sentry/mcp-server` | custom license | `io.github.getsentry/sentry-mcp` | ok |

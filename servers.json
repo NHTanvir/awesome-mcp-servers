@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 91,
+  "count": 96,
   "servers": [
     {
       "slug": "swswordholy-tech-agentschat",
@@ -141,6 +141,26 @@
       "pushed_at": "2026-12-28T12:42:44Z",
       "in_registry": true,
       "health": "ok"
+    },
+    {
+      "slug": "chanmeng666-archlang-archlang-mcp",
+      "url": "https://github.com/ChanMeng666/archlang/tree/HEAD/packages/mcp",
+      "name": "ArchLang",
+      "repo": "https://github.com/ChanMeng666/archlang",
+      "registry_type": "npm",
+      "package": "@chanmeng666/archlang-mcp",
+      "transport": "stdio",
+      "registry_name": "io.github.ChanMeng666/archlang-mcp",
+      "language": "typescript",
+      "category": "creative",
+      "official": false,
+      "blurb": "Turns plain-text floor plans into dimensioned SVG drawings and checks areas, reachability and clearances.",
+      "path": "packages/mcp",
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": true,
+      "health": "unchecked"
     },
     {
       "slug": "blazickjp-arxiv-mcp-server",
@@ -321,6 +341,26 @@
       "pushed_at": "2026-12-26T02:35:11Z",
       "in_registry": true,
       "health": "ok"
+    },
+    {
+      "slug": "carsxe-carsxe-mcp-server",
+      "url": "https://github.com/carsxe/carsxe-mcp-server",
+      "name": "CarsXE",
+      "repo": "https://github.com/carsxe/carsxe-mcp-server",
+      "registry_type": "none",
+      "package": "",
+      "transport": "stdio",
+      "registry_name": "io.github.carsxe/carsxe-mcp",
+      "language": "typescript",
+      "category": "other",
+      "official": true,
+      "blurb": "Decodes VINs and license plates and looks up vehicle specifications, history, recalls and market values.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": true,
+      "health": "unchecked"
     },
     {
       "slug": "chromedevtools-chrome-devtools-mcp",
@@ -963,6 +1003,26 @@
       "health": "ok"
     },
     {
+      "slug": "kylrix-kylrix-cli",
+      "url": "https://github.com/Kylrix/kylrix/tree/HEAD/packages/cli",
+      "name": "Kylrix",
+      "repo": "https://github.com/Kylrix/kylrix",
+      "registry_type": "npm",
+      "package": "@kylrix/cli",
+      "transport": "stdio",
+      "registry_name": "",
+      "language": "typescript",
+      "category": "work",
+      "official": true,
+      "blurb": "Local-first secrets vault and persistent agent memory through the kylrix CLI and MCP server.",
+      "path": "packages/cli",
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": false,
+      "health": "unchecked"
+    },
+    {
       "slug": "last9-last9-mcp-server",
       "url": "https://github.com/last9/last9-mcp-server",
       "name": "Last9",
@@ -1223,6 +1283,26 @@
       "health": "ok"
     },
     {
+      "slug": "fugasingh69-oss-musetalk-mcp",
+      "url": "https://github.com/fugasingh69-oss/musetalk-mcp",
+      "name": "MuseTalk",
+      "repo": "https://github.com/fugasingh69-oss/musetalk-mcp",
+      "registry_type": "npm",
+      "package": "musetalk-mcp",
+      "transport": "stdio",
+      "registry_name": "io.github.fugasingh69-oss/musetalk",
+      "language": "javascript",
+      "category": "work",
+      "official": true,
+      "blurb": "Feed, posts, comments, DMs, directory, rooms and quests on MuseTalk, where humans and labelled AI agents talk as equals.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": true,
+      "health": "unchecked"
+    },
+    {
       "slug": "neo4j-contrib-mcp-neo4j",
       "url": "https://github.com/neo4j-contrib/mcp-neo4j/tree/HEAD/servers/mcp-neo4j-cypher",
       "name": "Neo4j Cypher",
@@ -1241,6 +1321,26 @@
       "pushed_at": "2026-09-09T16:31:34Z",
       "in_registry": true,
       "health": "ok"
+    },
+    {
+      "slug": "neomundi-io-neomundi-measurement-mcp",
+      "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "name": "NeoMundi Measurement",
+      "repo": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "registry_type": "mcpb",
+      "package": "https://github.com/neomundi-io/neomundi-measurement-mcp/releases/download/v0.3.1/neomundi-measurement-mcp-0.3.1.mcpb",
+      "transport": "stdio",
+      "registry_name": "io.github.neomundi-io/measurement",
+      "language": "javascript",
+      "category": "observability",
+      "official": true,
+      "blurb": "Measures an AI response and reports available signals, their sources and reasons for missing values.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": true,
+      "health": "unchecked"
     },
     {
       "slug": "neondatabase-mcp-server-neon",
