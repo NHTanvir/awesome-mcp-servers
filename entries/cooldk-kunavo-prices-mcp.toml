@@ -1,0 +1,10 @@
+name = "Kunavo Prices MCP"
+repo = "https://github.com/cooldk/kunavo-prices-mcp"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "javascript"
+category = "other"
+official = true
+blurb = "Lists public Kunavo model prices and compares price tiers by model ID without an API key."
