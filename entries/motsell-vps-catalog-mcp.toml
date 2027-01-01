@@ -1,0 +1,11 @@
+name = "MOTSELL VPS Catalog"
+repo = "https://github.com/motsell/vps-catalog-mcp"
+registry_type = "mcpb"
+package = "https://github.com/motsell/vps-catalog-mcp/releases/download/v0.1.0/motsell-vps-catalog.mcpb"
+transport = "stdio"
+registry_name = ""
+language = "go"
+category = "cloud"
+official = true
+blurb = "Find MOTSELL KVM VPS plans by CPU, RAM, disk, or plan code and term from public catalog.json with no key or DC filter."
+maintainer = false
