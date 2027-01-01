@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 96,
+  "count": 97,
   "servers": [
     {
       "slug": "swswordholy-tech-agentschat",
@@ -1281,6 +1281,26 @@
       "pushed_at": "2026-11-14T04:51:26Z",
       "in_registry": true,
       "health": "ok"
+    },
+    {
+      "slug": "motsell-vps-catalog-mcp",
+      "url": "https://github.com/motsell/vps-catalog-mcp",
+      "name": "MOTSELL VPS Catalog",
+      "repo": "https://github.com/motsell/vps-catalog-mcp",
+      "registry_type": "mcpb",
+      "package": "https://github.com/motsell/vps-catalog-mcp/releases/download/v0.1.0/motsell-vps-catalog.mcpb",
+      "transport": "stdio",
+      "registry_name": "",
+      "language": "go",
+      "category": "cloud",
+      "official": true,
+      "blurb": "Find MOTSELL KVM VPS plans by CPU, RAM, disk, or plan code and term from public catalog.json with no key or DC filter.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": false,
+      "health": "unchecked"
     },
     {
       "slug": "fugasingh69-oss-musetalk-mcp",

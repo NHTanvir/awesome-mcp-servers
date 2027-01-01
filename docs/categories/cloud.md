@@ -14,4 +14,5 @@ Cloud accounts, clusters and infrastructure code.
 | [Heroku](https://github.com/heroku/heroku-mcp-server) | Apps, dynos, add-ons, pipelines and logs on Heroku. | npm `@heroku/mcp-server` | Apache-2.0 |  | ok |
 | [Kubernetes and OpenShift](https://github.com/containers/kubernetes-mcp-server) | Talks to the cluster API directly, without kubectl, for Kubernetes and OpenShift. | npm `kubernetes-mcp-server` | Apache-2.0 | `io.github.containers/kubernetes-mcp-server` | ok |
 | [Kubernetes by kubectl](https://github.com/Flux159/mcp-server-kubernetes) | Manages a cluster through your kubectl and Helm setup. | npm `mcp-server-kubernetes` | MIT |  | ok |
+| [MOTSELL VPS Catalog](https://github.com/motsell/vps-catalog-mcp) | Find MOTSELL KVM VPS plans by CPU, RAM, disk, or plan code and term from public catalog.json with no key or DC filter. | MCP bundle |  |  | unchecked |
 | [Terraform](https://github.com/hashicorp/terraform-mcp-server) | Provider and module docs from the Terraform Registry, and HCP Terraform workspaces. | Docker image `docker.io/hashicorp/terraform-mcp-server` | MPL-2.0 | `io.github.hashicorp/terraform-mcp-server` | ok |
