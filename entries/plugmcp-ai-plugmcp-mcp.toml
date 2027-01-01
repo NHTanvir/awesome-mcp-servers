@@ -1,0 +1,11 @@
+name = "PlugMCP directory"
+repo = "https://github.com/plugmcp-ai/plugmcp-mcp"
+registry_type = "npm"
+package = "plugmcp-mcp"
+transport = "stdio"
+registry_name = "ai.plugmcp/directory"
+language = "javascript"
+category = "other"
+official = true
+blurb = "Searches MCP servers and agent skills, compares them, and returns install configs for an MCP client."
+maintainer = false
