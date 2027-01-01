@@ -73,7 +73,7 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [Todoist](https://github.com/todoist/todoist-mcp) | Tasks, projects and sections in Todoist. | npm `@doist/todoist-mcp` | MIT | `net.todoist/mcp` | ok |
 | [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) | Looks up UK companies, officers, and filings from the public Companies House register. | npm `@mambalabsdev/mcp-uk-companies-house-lookup` | MIT | `com.mambabuilt/mcp-uk-companies-house-lookup` | ok |
 
-## Not in the registry (33)
+## Not in the registry (34)
 
 Many good servers are missing because nobody has published a record for them yet.
 
@@ -100,6 +100,7 @@ Many good servers are missing because nobody has published a record for them yet
 | [Logfire](https://github.com/pydantic/logfire-mcp) | Exceptions and trace queries from Pydantic Logfire. | PyPI `logfire-mcp` | MIT |  | ok |
 | [Markdownify](https://github.com/zcaceres/markdownify-mcp) | Converts files, web pages and YouTube videos to Markdown. | npm `mcp-markdownify-server` | MIT |  | ok |
 | [MarkItDown](https://github.com/microsoft/markitdown/tree/HEAD/packages/markitdown-mcp) | Converts PDF, Office, image and audio files to Markdown. | PyPI `markitdown-mcp` | MIT |  | ok |
+| [MCP Score](https://github.com/banderBR/mcp-score) | Audits an MCP server and scores quality and security out of 100, with findings. | Install from source |  |  | unchecked |
 | [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) | Google's server for many databases, with tools that you define in YAML. | npm `@toolbox-sdk/server` | Apache-2.0 |  | ok |
 | [MOTSELL VPS Catalog](https://github.com/motsell/vps-catalog-mcp) | Find MOTSELL KVM VPS plans by CPU, RAM, disk, or plan code and term from public catalog.json with no key or DC filter. | MCP bundle |  |  | unchecked |
 | [Neon](https://github.com/neondatabase/mcp-server-neon) | Projects, branches and SQL in Neon's serverless PostgreSQL. | npm `@neondatabase/mcp-server-neon` | MIT |  | ok |

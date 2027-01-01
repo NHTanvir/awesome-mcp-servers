@@ -13,6 +13,7 @@ Repositories, code search, builds, API clients and library documentation.
 | [Context7](https://github.com/upstash/context7) | Current documentation and code examples for a library, by version. | npm `@upstash/context7-mcp` | MIT | `io.github.upstash/context7` | ok |
 | [Git MCP Server](https://github.com/cyanheads/git-mcp-server) | Clone, branch, merge, rebase, stash and worktree commands for local repositories. | npm `@cyanheads/git-mcp-server` | Apache-2.0 | `io.github.cyanheads/git-mcp-server` | ok |
 | [GitHub](https://github.com/github/github-mcp-server) | Repositories, issues, pull requests, Actions and code security on GitHub. | Docker image `ghcr.io/github/github-mcp-server` | MIT | `io.github.github/github-mcp-server` | ok |
+| [MCP Score](https://github.com/banderBR/mcp-score) | Audits an MCP server and scores quality and security out of 100, with findings. | Install from source |  |  | unchecked |
 | [Nx](https://github.com/nrwl/nx-console/tree/HEAD/apps/nx-mcp) | Projects, tasks, generators and docs of an Nx workspace. | npm `nx-mcp` | MIT | `io.github.nrwl/nx-mcp` | ok |
 | [Postman](https://github.com/postmanlabs/postman-mcp-server) | Collections, environments, mocks and API specifications in Postman. | npm `@postman/postman-mcp-server` | Apache-2.0 | `com.postman/postman-mcp-server` | ok |
 | [Serena](https://github.com/oraios/serena) | Finds and edits code by symbol instead of by text, through language servers. | PyPI `serena-agent` | custom license | `io.github.oraios/serena` | ok |

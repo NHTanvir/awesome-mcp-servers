@@ -13,7 +13,7 @@ A Model Context Protocol (MCP) server gives an AI assistant tools, such as a dat
 
 A green PR is merged within 48 hours. No star, badge or backlink is needed. Hosted endpoint only? Use [awesome-remote-mcp-servers](https://github.com/NHTanvir/awesome-remote-mcp-servers).
 
-**97 servers**, 64 of them in the official MCP registry. Last checked on 2026-12-28.
+**98 servers**, 64 of them in the official MCP registry. Last checked on 2026-12-28.
 
 ## Contents
 
@@ -55,6 +55,7 @@ Repositories, code search, builds, API clients and library documentation.
 - [Context7](https://github.com/upstash/context7) - Current documentation and code examples for a library, by version. npm `@upstash/context7-mcp`, MIT, TypeScript, official, in the MCP registry.
 - [Git MCP Server](https://github.com/cyanheads/git-mcp-server) - Clone, branch, merge, rebase, stash and worktree commands for local repositories. npm `@cyanheads/git-mcp-server`, Apache-2.0, TypeScript, in the MCP registry.
 - [GitHub](https://github.com/github/github-mcp-server) - Repositories, issues, pull requests, Actions and code security on GitHub. Docker image `ghcr.io/github/github-mcp-server`, MIT, Go, official, in the MCP registry.
+- [MCP Score](https://github.com/banderBR/mcp-score) - Audits an MCP server and scores quality and security out of 100, with findings. Install from source, Python.
 - [Nx](https://github.com/nrwl/nx-console/tree/HEAD/apps/nx-mcp) - Projects, tasks, generators and docs of an Nx workspace. npm `nx-mcp`, MIT, TypeScript, official, in the MCP registry.
 - [Postman](https://github.com/postmanlabs/postman-mcp-server) - Collections, environments, mocks and API specifications in Postman. npm `@postman/postman-mcp-server`, Apache-2.0, TypeScript, official, in the MCP registry.
 - [Serena](https://github.com/oraios/serena) - Finds and edits code by symbol instead of by text, through language servers. PyPI `serena-agent`, custom license, Python, in the MCP registry.

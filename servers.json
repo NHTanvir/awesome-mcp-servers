@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 97,
+  "count": 98,
   "servers": [
     {
       "slug": "swswordholy-tech-agentschat",
@@ -1161,6 +1161,26 @@
       "pushed_at": "2026-12-14T08:12:46Z",
       "in_registry": false,
       "health": "ok"
+    },
+    {
+      "slug": "banderbr-mcp-score",
+      "url": "https://github.com/banderBR/mcp-score",
+      "name": "MCP Score",
+      "repo": "https://github.com/banderBR/mcp-score",
+      "registry_type": "none",
+      "package": "",
+      "transport": "stdio",
+      "registry_name": "",
+      "language": "python",
+      "category": "code",
+      "official": false,
+      "blurb": "Audits an MCP server and scores quality and security out of 100, with findings.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": false,
+      "health": "unchecked"
     },
     {
       "slug": "googleapis-mcp-toolbox",
