@@ -1,0 +1,11 @@
+name = "Outscraper"
+repo = "https://github.com/outscraper/outscraper-mcp-server"
+registry_type = "npm"
+package = "outscraper-mcp"
+transport = "stdio"
+registry_name = "io.github.outscraper/outscraper-mcp-server"
+language = "typescript"
+category = "search"
+official = true
+blurb = "Searches business listings, extracts Google Maps places and reviews, and enriches company data."
+maintainer = false
