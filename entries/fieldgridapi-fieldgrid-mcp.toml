@@ -1,0 +1,11 @@
+name = "FieldGrid"
+repo = "https://github.com/fieldgridapi/fieldgrid-mcp"
+registry_type = "mcpb"
+package = "https://github.com/fieldgridapi/fieldgrid-mcp/releases/download/v0.1.8/fieldgrid-mcp-0.1.8.mcpb"
+transport = "streamable-http"
+registry_name = "io.github.fieldgridapi/fieldgrid-mcp"
+language = "javascript"
+category = "search"
+official = true
+blurb = "Public web data for Google Ads, App Store, Google Play, Shopify, Chrome Web Store, Bluesky, ATS jobs, YC, and HN."
+maintainer = false
