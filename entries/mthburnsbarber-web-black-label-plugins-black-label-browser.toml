@@ -1,0 +1,12 @@
+name = "Black Label Browser"
+repo = "https://github.com/mthburnsbarber-web/black-label-plugins"
+path = "black-label-browser"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "python"
+category = "browsers"
+official = true
+blurb = "Runs web tasks in a hidden Chromium or WebKit on macOS, with its own profile, mouse and keyboard."
+maintainer = false
