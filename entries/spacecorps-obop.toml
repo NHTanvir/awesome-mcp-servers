@@ -1,0 +1,11 @@
+name = "obop"
+repo = "https://github.com/SpaceCorps/obop"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "rust"
+category = "work"
+official = true
+blurb = "Search sales leads, review draft invoices and request human approval to post an invoice."
+maintainer = false
