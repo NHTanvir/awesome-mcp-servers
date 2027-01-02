@@ -1,0 +1,11 @@
+name = "iShine B2B MCP"
+repo = "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp"
+registry_type = "none"
+package = ""
+transport = "streamable-http"
+registry_name = ""
+language = "typescript"
+category = "other"
+official = true
+blurb = "Serves a device maker's product specs, MOQ, certifications, order terms and return policy to buyers over Streamable HTTP."
+maintainer = false
